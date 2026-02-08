@@ -1,0 +1,8 @@
+
+{
+  "name": "Digital Globe Printing",
+  "description": "A premium printing service provider website showcasing digital, sublimation, offset, laser, and certificate printing with an integrated AI print advisor.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
